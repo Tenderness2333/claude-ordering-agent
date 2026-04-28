@@ -1,0 +1,39 @@
+{
+  "categories": [
+    {
+      "name": "热菜",
+      "items": [
+        {"id": "h001", "name": "麻婆豆腐", "price": 28, "spicy": true, "description": "经典川菜，麻辣鲜香"},
+        {"id": "h002", "name": "水煮鱼", "price": 68, "spicy": true, "description": "鲜嫩鱼片配麻辣红油"},
+        {"id": "h003", "name": "辣子鸡", "price": 48, "spicy": true, "description": "干辣椒爆炒鸡块"},
+        {"id": "h004", "name": "宫保鸡丁", "price": 38, "spicy": true, "description": "酸甜微辣，下饭神器"},
+        {"id": "h005", "name": "西红柿炒蛋", "price": 22, "spicy": false, "description": "家常菜，老少皆宜"},
+        {"id": "h006", "name": "清炒时蔬", "price": 18, "spicy": false, "description": "当季新鲜绿叶菜"}
+      ]
+    },
+    {
+      "name": "凉菜",
+      "items": [
+        {"id": "c001", "name": "口水鸡", "price": 32, "spicy": true, "description": "凉菜，麻辣开胃"},
+        {"id": "c002", "name": "凉拌黄瓜", "price": 12, "spicy": false, "description": "清爽解腻"},
+        {"id": "c003", "name": "皮蛋豆腐", "price": 16, "spicy": false, "description": "夏日冰镇凉菜"}
+      ]
+    },
+    {
+      "name": "主食",
+      "items": [
+        {"id": "s001", "name": "米饭", "price": 3, "spicy": false, "description": "东北珍珠米"},
+        {"id": "s002", "name": "蛋炒饭", "price": 18, "spicy": false, "description": "经典蛋炒饭"},
+        {"id": "s003", "name": "牛肉面", "price": 28, "spicy": false, "description": "汤鲜肉嫩"}
+      ]
+    },
+    {
+      "name": "饮品",
+      "items": [
+        {"id": "d001", "name": "可乐", "price": 6, "spicy": false, "description": "冰镇"},
+        {"id": "d002", "name": "酸梅汤", "price": 8, "spicy": false, "description": "解辣神器"},
+        {"id": "d003", "name": "现榨橙汁", "price": 15, "spicy": false, "description": "新鲜水果现榨"}
+      ]
+    }
+  ]
+}
